@@ -107,4 +107,4 @@ Through this project, I gained practical experience in:
 
 BS Computer Science
 
-Aspiring Software Engineer | AI & .NET Enthusiast
+Aspiring Software Engineer
